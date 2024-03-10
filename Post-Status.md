@@ -1,6 +1,7 @@
 - readyToSell: After seller post the product to the public market
 - buyerChecking: After buyer buy a post
 - buyerComplaining: buyer report a problem in their buyed post
+- buyerCanceledComplain
 - sellerDeniedComplain: seller re-check the post after buyerComplain
 - buyerLastConfirmOrCallAdmin: after seller confirm that no error in the post.
 - waitingAdmin: if buyer call admin. 
