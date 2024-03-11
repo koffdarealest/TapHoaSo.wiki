@@ -2,7 +2,7 @@
 - buyerChecking: After buyer buy a post
 - buyerComplaining: buyer report a problem in their buyed post
 - buyerCanceledComplain
-- sellerDeniedComplain: seller re-check the post after buyerComplain
+- sellerDeniedComplaint: seller re-check the post after buyerComplain
 - // buyerLastConfirmOrCallAdmin: after seller confirm that no error in the post.
 - waitingAdmin: if buyer call admin. 
 - done: transaction complete, transfer money to seller.
